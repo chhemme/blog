@@ -8,7 +8,7 @@ Need help with off_set? Here are the answers to common questions.
 
 ## Contact
 
-Email: **[your support email]**
+Email: **[leader.cesium.0j@icloud.com](mailto:leader.cesium.0j@icloud.com)**
 
 Please include your device model, iOS version, and a short description of what happened.
 
